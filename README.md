@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Turn it into the site for <my school: name, city and address, languages or subjects, levels, lesson days and times, term dates, teachers, clubs or trips, fees and refund terms, how people book a trial>. Replace the brand name with its --len, the languages, times, fees and teachers first. Keep the gate script in the head, the data-8b-section, data-8b-motion and data-8b-items attributes, four student notes and three level questions; add no animation library. Never invent prices, dates, teacher bios, refunds or contacts; ask me.
 ```
 
-Start with the six languages and their times, the three fees, the four teachers, the clubs, the trips and the contact block. Rename the brand and update the wordmark's --len, which sizes the first-screen wordmark. As a language course website template for Claude Code, Cursor or Codex, vibe coding goes fastest when you supply refund terms, hours and teacher bios yourself, then [start Claude Code in the folder](https://8b.com/templates/for-claude-code/). Replace the stock teacher portraits with your own staff.
+Start with the six languages and their times, the three fees, the four teachers, the clubs, the trips and the contact block. Rename the brand and update the wordmark's --len, which sizes the first-screen wordmark. As a language course website template for Claude Code, Cursor or Codex, vibe coding goes fastest when you supply refund terms, hours and teacher bios yourself, then start Claude Code in the folder, using the steps on the page of [design templates for Claude Code](https://8b.com/templates/for-claude-code/). Replace the stock teacher portraits with your own staff.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=language-course-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -61,7 +61,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=langu
 ## Questions
 
 **Is this a language school website template free for commercial use?**  
-Yes. It is a single index.html, a [whole school on one scroll](https://8b.com/templates/one-page/), under the MIT license, so a school, a freelancer or an agency can use it at no cost. It needs no GSAP, Lenis or other library and no build step. The photos come from Unsplash and the typeface, Schibsted Grotesk, is under the Open Font License.
+Yes. Under the MIT license, one index.html is a [one page template](https://8b.com/templates/one-page/) for a language school, with the whole school on one scroll, so a school, a freelancer or an agency can use it at no cost. It needs no GSAP, Lenis or other library and no build step. The photos come from Unsplash and the typeface, Schibsted Grotesk, is under the Open Font License.
 
 **Can students book a trial lesson on the page?**  
 Not yet. Every trial button jumps to the contact form, which requires a name and an email, shows a thank-you line and clears itself without sending anything. Connect Formspree or Netlify Forms with the steps in AGENTS.md, or point the buttons at your booking system, and rewrite the thank-you line, which promises a call within a day.
@@ -77,6 +77,15 @@ Choose it for a school with groups, terms and a talkative brand. This build move
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, form, email) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/language-course-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
